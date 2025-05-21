@@ -18,3 +18,6 @@ F-> Pin 20
 G-> Pin 21
 
 Gnd -> Resistencia 330omh -> Gnd
+
+## Condiciones de operación
+El circuito funciona correctamente mientras los segmentos sean conectados al pin correcto correspondiente al mapa de los dígitos 
