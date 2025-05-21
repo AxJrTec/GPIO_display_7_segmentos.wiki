@@ -67,8 +67,25 @@ Para representar el valor actual en terminal definimos previamente una lista con
                    '8', '9', 'A', 'b', 'C', 'd', 'E', 'F']
 ```
 
-
+Ahora, antes de iniciar el bucle principal liberamos todos los pines GPIO que podrían estar siendo utilizados.
 
 ```python3
+    GPIO.cleanup()
+```
 
+Inicializamos un bucle el cual recorre todos los valores posibles en los patrones definidos con anterioridad, una vez que recorre todos, repite el proceso. Durante cada recorrido, muestra en terminal el valor actual que es representado. Luego, activa los segmentos correctos en el display y espera 1 segundo antes de representar el siguiente número en el display.
+
+```python3
+    while True:
+        for i in range(len(patron_digitos)):
+            print(digitos_hex[i])  # Muestra el dígito en la consola
+            display_number(pines_segmentos, patron_digitos[i])  # Enciende los segmentos correspondientes
+            time.sleep(1)  # Espera 1 segundo antes de mostrar el siguiente número
+```
+
+Ahora, con un **if** aseguramos que el script se ejecute solo si es el archivo principal y no un módulo importado. Llamando a la función **main()** para iniciar la ejecución del programa.
+
+```python3
+if __name__ == "__main__":
+    main()
 ```
