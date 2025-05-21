@@ -11,4 +11,5 @@ Se utilizarán los siguientes componentes
 ## Software
 * El display de 7 segmentos se controla a través de los pines GPIO de la raspberry Pi con un programa en python usando la biblioteca RPi.GPIO.
 
-### El funcionamiento se comprueba mostrando correctamente los dígitos en el display
+## Comprobación
+El funcionamiento se comprueba mostrando correctamente los dígitos en el display.
