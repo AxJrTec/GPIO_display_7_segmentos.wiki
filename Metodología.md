@@ -18,4 +18,4 @@ Se conecta cada ánodo de un segmento a un pin de salida GPIO
 - Salida: Se envía como parámetro de salida por los pines GPIO asignados, el patrón correspondiente a cada número hexadecimal.
 
 ## Condiciones de operación
-El circuito funciona correctamente mientras los segmentos sean conectados al pin correcto correspondiente al mapa de los dígitos 
+El circuito funciona correctamente mientras los segmentos sean conectados al pin correcto correspondiente al mapa de los dígitos.
